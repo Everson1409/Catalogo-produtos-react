@@ -10,6 +10,11 @@ function ProdutoForm({adicionarProduto}){
 
         e.preventDefault();
 
+           if(!nome || !preco || !descricao){
+        alert("Por favor, preencha todos os campos!");
+        return;
+    }
+
         const  novoProduto = {
             id: Date.now(),
             nome,
